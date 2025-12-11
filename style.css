@@ -1,0 +1,558 @@
+body{
+    margin: 0;
+}
+
+
+.Header{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+} 
+
+.Header h1{
+    color: #000;
+text-align: center;
+font-family: Italiana;
+font-size: 64px;
+font-style: normal;
+font-weight: 400;
+
+}
+
+.Header img {
+width: 350px;
+padding-top: 30px;
+}
+
+
+.WhoAmI{
+display: flex;
+flex-direction: column;
+    align-items: center;
+background-color: #000;
+}
+img{
+    max-width: 100%;
+}
+
+.WhoAmI p{
+color: #FFF;
+text-align: center;
+font-family: Abel;
+font-size: 12px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+width: 40%;
+margin:0;
+padding: 20px;
+}
+
+
+.ShowMe{
+    text-align: center;
+}
+
+.ShowMe h2:first-of-type{
+color: #FFF;
+text-align: center;
+font-family: Italiana;
+font-size: 48px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+background-color: #000;
+margin: 0%;
+}
+
+.ShowMe h2:last-of-type{
+    color: #000;
+font-family: Italiana;
+font-size: 48px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+margin: 0%;
+}
+
+ hr {
+    color: #000;
+} 
+
+.EducationSkills{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.EducationSkills h2{
+font-family: Italiana;
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+
+.EducationSkills p{
+text-align: center;
+font-family: Abel;
+font-size: 12px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.Education{
+    text-align: center ;
+}
+.Skills{
+     text-align: center ;
+}
+
+.Skills img{
+    padding: 5px;
+}
+
+.Experience h2{
+  font-family: Italiana;
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;  
+}
+
+.Experience{
+   text-align: center;
+font-family: Abel;
+font-size: 12px;
+font-style: normal;
+font-weight: 400;
+line-height: normal; 
+}
+
+.Resume {
+   font-family: Italiana;
+font-size: 24px;
+font-style: normal;
+font-weight: 400; 
+text-align: center;
+padding-top: 10px;
+}
+
+.Resume a{
+    color: #000;
+}
+
+
+.Advertisements h2{
+    text-align: center;
+font-family: Italiana;
+font-size: 32px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+
+.img1{
+    width: 174px;
+}
+
+.img2{
+   width: 224px;
+}
+
+.img3{
+  width: 174px;
+}
+
+.Addpics{
+    display:flex;
+   align-items: center;
+    flex-direction: column;
+    margin: 0%;
+    gap: 20px;
+}
+
+.Advertisements p{
+    text-align: center;
+font-family: Abel;
+font-size: 12px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+max-width: 247px;
+margin: 10px auto;
+}
+
+.Typography{
+    background-color: #000;
+}
+.Typography h2{
+    color: #FFF;
+text-align: center;
+font-family: Italiana;
+font-size: 32px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+padding-top: 50px;
+}
+
+.img4{
+width: 277px;
+}
+
+.img5{
+    width: 169px;
+}
+
+.Typography p{
+    color: #FFF;
+text-align: center;
+font-family: Abel;
+font-size: 12px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+width: 189px;
+display: flex;
+margin: auto;
+padding-top: 20px;
+padding-bottom: 40px;
+}
+
+.Orange{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.img6{
+    width: 315px;
+    display: flex;
+  margin: auto;
+  padding-top: 20px;
+}
+
+.illustrations h2{
+color: #010012;
+text-align: center;
+font-family: Italiana;
+font-size: 32px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+
+.illustrations p{
+text-align: center;
+font-family: Abel;
+font-size: 12px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+max-width:  247px;
+display: flex;
+margin: auto;
+}
+
+.img7{
+width: 145px;
+}
+
+.img8{
+    width: 123px;
+}
+
+.img9{
+width: 140px;    
+}
+.img10{
+   width: 125px; 
+}
+
+.img11{
+  width: 107px;  
+}
+
+.img12{
+    width: 103px;
+}
+
+.Illpics {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 10px;
+padding: 5px;
+}
+.Illpics img{
+    width: 45%;
+    align-self: flex-start;
+}
+
+.Footer{
+    background-color: #000;
+    background-image: url("footerpic.png");
+    background-position: center center;
+    background-size: cover;
+   
+}
+
+.Footer p{
+color: #FFFAFA;
+font-family: Abel;
+font-size: 12px;
+font-style: normal;
+font-weight: 400;
+}
+
+.Footer a{
+color: #FFFAFA;
+font-family: Abel;
+font-size: 12px;
+font-style: normal;
+font-weight: 400;
+}
+
+
+.Footer h2{
+color: #FFF;
+text-align: center;
+font-family: Italiana;
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+padding-top: 20px;
+padding-bottom: 20px;
+}
+
+.Phone{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding-left: 30px;
+    align-items: center;
+
+}
+
+
+.Email{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding-left: 30px;
+        align-items: center;
+     
+}
+
+.LinkedIn{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding-left: 30px;
+        align-items: center;
+}
+
+.Header, .WhoAmI, .ShowMe, .EducationSkills, .Education, .Skills, .Experience, .Experiencep, .Advertisements, .img1, .img2, .img3, .img4, .img5, .Typography, .illustrations, .Illpics, .Footer  {
+    max-width: 1560px;
+    margin: auto;
+}
+/* !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! */
+
+@media screen and (min-width:700px) {
+    .Header{
+       display: flex; 
+       flex-direction: row;
+       justify-content: space-between;
+       padding: 30px;
+    }
+
+    
+.WhoAmI p{
+font-size: 32px;
+}
+ 
+    
+.WhoAmI p:first-of-type{
+   align-self: flex-end;
+   margin-top: 20px;
+   margin-right: 90px;
+   transform: translateY(50px);
+}   
+
+
+.WhoAmI p:last-of-type{
+   align-self: flex-start;
+   margin-bottom: 20px;
+   margin-left: 90px;
+  transform: translateY(-40px);
+}   
+
+
+.ShowMe h2:first-of-type{
+font-size: 220px;
+}
+
+.ShowMe h2:last-of-type{
+font-size: 220px;
+}
+
+
+.EducationSkills h2{
+font-size: 48px;}
+
+.EducationSkills p{
+font-size: 24px;}
+
+.Education{
+    text-align: center ;
+}
+
+.Skills img{
+    padding: 10px;
+    width: 70px;
+}
+
+.Experience h2{
+    font-size: 48px;
+}
+.Experience p{
+    font-size: 24px;
+ 
+}
+
+.Experiencep{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-content: space-around;
+}
+
+.Resume{
+font-size: 50px;
+}
+
+.Advertisements h2{
+    font-size: 128px;
+}
+
+.img1{
+    width: 385px;
+}
+
+.img2{
+   width: 495px;
+}
+
+.img3{
+  width: 413px;
+}
+
+.Addpics{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.Advertisements p{
+font-size: 20px;
+padding-top: 50px;
+
+}
+
+.Typography h2{
+font-size: 128px;
+}
+
+.img4{
+width: 771px;
+margin: 0;
+}
+
+.img5{
+    width: 491px;
+    margin: 0;
+}
+
+.Typography p{
+font-size: 20px;
+width: 346px;
+
+}
+
+.Orange{
+    flex-direction: row;
+    gap: 40px; 
+}
+
+.PoemandWodrs{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.img6{
+    width: 1229px;
+  padding-top: 200px;}
+
+.illustrations h2{
+font-size: 128px;
+}
+
+.illustrations p{
+font-size: 20px;
+max-width: 400px;
+}
+
+
+.img7{
+width: 427px;
+}
+
+.img8{
+    width: 374px;
+}
+
+.img9{
+width: 363px;    
+}
+.img10{
+   width: 294px; 
+}
+
+.img11{
+  width: 378px;  
+}
+
+.img12{
+    width: 378px;
+}
+
+.Illpics img{
+    width: 30%;
+}
+
+
+.Footer p{
+font-size: 20px;
+}
+
+.Footer a{
+font-size: 20px;
+}
+
+.Footer h2{
+font-size: 64px;
+}
+
+
+
+
+
+
+
+
+
+}
